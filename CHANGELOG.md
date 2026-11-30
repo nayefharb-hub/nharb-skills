@@ -3,6 +3,19 @@
 One section per release, newest first. A release is the tag `vX.Y.Z` on `main`.
 Each heading is exactly `## X.Y.Z — YYYY-MM-DD`: the upgrade prompt reads these headings.
 
+## 1.3.0 — 2026-11-30
+
+- **New skill `/nharb:solve`.** Solves a problem at its cause, not its symptom. It reads the
+  project's rules, reproduces the symptom, and finds the real problem by asking whether it lies in
+  the output or in the process that made it; the diagnosis must predict a second instance, which it
+  then looks for. It researches what has been tried (history, pull requests, tickets, decision
+  records, workarounds in the code and rules in the instructions) and sorts each attempt into a
+  workaround, a tool switch or a real solution. It designs a structural fix (the bad output cannot
+  be produced or cannot ship) and asks the user to choose among candidates with their costs. It
+  designs a check that runs by itself, and counts it as verification only once it has been seen to
+  fail on the broken version and pass on good inputs. Where the project has a workflow for changes,
+  it hands its write-up to that workflow as a ticket, after asking, instead of building.
+
 ## 1.2.0 — 2026-11-07
 
 - **New skill `/nharb:full-replay`.** A full-replay sweep: after the user's yes, on a separate
